@@ -4,7 +4,7 @@ import FlowerlandingPage from './FlowerLandingPage';
 
 export default function App() {
   return (
-    <SafeAreaView style={styles.container}>
+    <SafeAreaView style={styles.container}> {/* Use SafeAreaView to ensure content is displayed within the safe area boundaries of a device */}
      <FlowerlandingPage/>
     </SafeAreaView>
   );
