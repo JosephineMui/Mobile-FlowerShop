@@ -1,3 +1,6 @@
+// To run the app, you can use the following command in your terminal:
+// npm run web
+
 import React from 'react';
 import { SafeAreaView, StyleSheet } from 'react-native';
 import FlowerlandingPage from './FlowerLandingPage';
